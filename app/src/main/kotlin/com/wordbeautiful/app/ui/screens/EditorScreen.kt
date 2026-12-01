@@ -22,6 +22,7 @@ import com.wordbeautiful.app.SupabaseClient
 import com.wordbeautiful.app.ui.components.GlassCard
 import kotlinx.coroutines.launch
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun EditorScreen(nav: androidx.navigation.NavController, docId: String) {
     var doc by remember { mutableStateOf<com.wordbeautiful.app.Doc?>(null) }

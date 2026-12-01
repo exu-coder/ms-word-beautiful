@@ -20,6 +20,7 @@ import com.wordbeautiful.app.SupabaseClient
 import com.wordbeautiful.app.ui.components.GlassCard
 import kotlinx.coroutines.launch
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(nav: androidx.navigation.NavController) {
     var docs by remember { mutableStateOf<List<com.wordbeautiful.app.Doc>>(emptyList()) }
